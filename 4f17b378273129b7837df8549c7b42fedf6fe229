@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7c29a3b1_40862940",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 7790
+      },
+      "writtenOn": "2019-12-18T20:44:38Z",
+      "side": 1,
+      "message": "Doesn\u0027t this need a public? I imagine you want to publish some headers?",
+      "revId": "4f17b378273129b7837df8549c7b42fedf6fe229",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}

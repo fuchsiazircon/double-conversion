@@ -8,6 +8,7 @@ config("config") {
   cflags = [
     "-Wno-unused-const-variable",
     "-Wno-unused-function",
+    "-Wno-conversion",
   ]
 }
 
@@ -40,4 +41,3 @@ static_library("double-conversion") {
 
   configs += [ ":config" ]
 }
-
